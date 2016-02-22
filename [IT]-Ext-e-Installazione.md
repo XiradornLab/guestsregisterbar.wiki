@@ -22,7 +22,7 @@ Nella versione successiva, verrà impostato un file css dove poter personalizzar
 
 ----
 ## Installazione
-Semplicissimo vi basta solo estrarre uno dei file con il nome guestsregisterbar-***** nella cartella
+Semplicissimo vi basta solo estrarre uno dei file con il nome grb-***** nella cartella
 `ext` per vedere il percorso seguente `ext/alex/guestsregisterbar`  
 Andate nel PDA e attivate l'estensione  
 **Finito!!!** Non serve altro
